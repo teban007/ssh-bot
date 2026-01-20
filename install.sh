@@ -184,7 +184,8 @@ cat > "$CONFIG_FILE" << EOF
     },
     "links": {
         "tutorial": "https://youtube.com",
-        "support": "https://t.me/soporte"
+        "support": "https://chat.whatsapp.com/JCLHoqgAWdJ1lxq0IMRTEF
+"
     },
     "paths": {
         "database": "$DB_FILE",
@@ -1675,4 +1676,5 @@ echo -e "${GREEN}═════════════════════
 echo -e "${YELLOW}Comandos disponibles:${NC}"
 echo -e "  ${CYAN}sshbot${NC}          - Panel de control"
 echo -e "  ${CYAN}pm2 logs ssh-bot${NC} - Ver logs en tiempo real"
+
 exit 0"
